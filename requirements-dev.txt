@@ -1,0 +1,11 @@
+# Test dependencies for the CPU-only, GPU-free test suite.
+# These cover the pure helper functions (e.g. protdbench/tools/biopython_utils.py)
+# and do NOT include the heavy structure-prediction stack (torch, Protenix, etc.),
+# which is installed separately via install.sh / download_tool_weights.sh.
+#
+# Lower-bound ranges (not exact pins) so the suite resolves across the Python
+# versions the package supports (setup.py: python_requires>=3.10).
+biopython>=1.83
+numpy>=1.26,<3
+scipy>=1.11
+pytest>=8
